@@ -62,7 +62,7 @@ class MotionService : Service(), SensorEventListener {
             startForeground(
                 1,
                 notification,
-                ServiceInfo.FOREGROUND_SERVICE_TYPE_SENSOR
+                ServiceInfo.FOREGROUND_SERVICE_TYPE_HEALTH
             )
         } else {
             startForeground(1, notification)

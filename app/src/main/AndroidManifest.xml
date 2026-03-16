@@ -22,7 +22,7 @@
         <service
             android:name=".MotionService"
             android:exported="false"
-            android:foregroundServiceType="sensor" />
+            android:foregroundServiceType="health" />
         <activity
             android:name=".MainActivity"
             android:exported="true"
